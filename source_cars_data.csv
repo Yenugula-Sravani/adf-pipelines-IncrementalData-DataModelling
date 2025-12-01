@@ -1,0 +1,9 @@
+Branch_ID,Dealer_ID,Model_ID,Revenue,Units_Sold,Date_ID,Day,Month,Year,Branch_Name,Product_Name
+B001,D001,M01-A,125000,10,2025-11-01,1,11,2025,Hyderabad Branch,Model A
+B001,D002,M02-B,98000,8,2025-11-01,1,11,2025,Hyderabad Branch,Model B
+B002,D001,M01-A,150000,12,2025-11-02,2,11,2025,Bengaluru Branch,Model A
+B003,D003,M03-C,45000,3,2025-11-02,2,11,2025,Chennai Branch,Model C
+B002,D002,M02-B,120000,11,2025-11-03,3,11,2025,Bengaluru Branch,Model B
+B001,D001,M01-A,130000,11,2025-11-04,4,11,2025,Hyderabad Branch,Model A
+B004,D004,M04-D,60000,4,2025-11-04,4,11,2025,Pune Branch,Model D
+B003,D003,M05-E,30000,2,2025-11-05,5,11,2025,Chennai Branch,Model E
